@@ -25,5 +25,8 @@
     "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "prisma": "^8.0.0-rc.36"
+  },
+  "overrides": {
+    "tar": "8.0.2"
   }
 }
